@@ -61,4 +61,4 @@ On the first run GATE downloads the Geant4 data sets, which takes a few minutes.
 
 ## Author
 
-Andreas Rössler – MSc Physics, University of Vienna · Postgraduate Course in Medical Physics, Medical University of Vienna
+Andreas Rössler – MSc Physics student, University of Vienna · Postgraduate Course in Medical Physics, Medical University of Vienna
