@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+.venv/
+venv/
+opengate_env/
+output/*edep*
+output/*-samples.mhd.json
+output/dose_dose.*

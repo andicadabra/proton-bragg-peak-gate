@@ -1,0 +1,4 @@
+opengate==10.1.2
+itk==5.4.8
+numpy
+matplotlib
